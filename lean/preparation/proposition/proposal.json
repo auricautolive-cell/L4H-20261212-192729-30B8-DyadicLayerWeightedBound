@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "\\sum_{k=0}^{\\ell-1}\\frac{\\beta_k}{2^k}+\\frac{\\beta_\\ell}{2^{\\ell-1}}\\leq\\frac54",
+      "id": "source-claim",
+      "lean_fragment": "∀ (l : ℕ) (b : ℕ → ℝ), 2 ≤ l →\n    b l ≤ 1/2 → b 0 ≤ 3/4 → 2 * b 0 + b 1 ≤ 2 →\n    (∀ k : ℕ, 1 ≤ k → k < l → b k + b (k + 1) ≤ 1) →\n    (∑ k ∈ Finset.range l, b k / (2 : ℝ) ^ k) + b l / (2 : ℝ) ^ (l - 1) ≤ 5/4",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-69f1309faf8d06e67e05be5ab349a43d0175cdec",
+  "reading": {
+    "en": {
+      "contribution": "The finite weighted inequality converts the adjacent-layer bounds into the required density estimate.",
+      "credit": "Žarko Ranđelović, Sets without projective cubes in cyclic groups, November 2026 arXiv edition, Section 2, page 4, weighted inequality claim.",
+      "motivation": "The finite weighted inequality converts the adjacent-layer bounds into the required density estimate.",
+      "statement": "Let $\\ell\\geq 2$. For real numbers $\\beta_0,\\ldots,\\beta_\\ell$, assume $\\beta_\\ell\\leq1/2$, $\\beta_0\\leq3/4$, $2\\beta_0+\\beta_1\\leq2$ and $\\beta_k+\\beta_{k+1}\\leq1$ for $1\\leq k<\\ell$. Then $\\sum_{k<\\ell}\\beta_k/2^k+\\beta_\\ell/2^{\\ell-1}\\leq5/4$.",
+      "title": "A weighted inequality for adjacent layer densities"
+    },
+    "zh": {
+      "contribution": "将该出处的完整命题写成闭合的 Lean 命题。",
+      "credit": "Žarko Ranđelović，《循环群中不含射影立方体的集合》，二零二六年十一月预印本第一版。Section 2, page 4, weighted inequality claim。",
+      "motivation": "对《相邻层密度的加权不等式》作独立核验。",
+      "statement": "设 $\\ell\\geq 2$，实数 $\\beta_0,\\ldots,\\beta_\\ell$ 满足 $\\beta_\\ell\\leq1/2$、$\\beta_0\\leq3/4$、$2\\beta_0+\\beta_1\\leq2$，且对 $1\\leq k<\\ell$ 有 $\\beta_k+\\beta_{k+1}\\leq1$。则 $\\sum_{k<\\ell}\\beta_k/2^k+\\beta_\\ell/2^{\\ell-1}\\leq5/4$。",
+      "title": "相邻层密度的加权不等式"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-192729-30B8-DyadicLayerWeightedBound",
+  "review_scope": {
+    "boundary_cases": "At minimum length two the sum has its three stated terms and one adjacent-pair assumption.",
+    "correspondence": {
+      "conclusion": "The closed proposition states the full claimed bound or statement for all the source parameters.",
+      "correspondence": "The first sum ranges from zero through the index before the last. The last term has the same dyadic weight as the previous term.",
+      "definitions": "The input sequence has real entries and only the stated upper bounds.",
+      "hypotheses": "The quantified restrictions on the input agree with the arithmetic setting in the fixed edition.",
+      "reviewer": "site-review-4P6DS2BhaRzVq-KA6xXWrykrDK0cfXmj24cHWNMbhsc",
+      "scope": "The finite weighted inequality converts the adjacent-layer bounds into the required density estimate.",
+      "source_statement": "The point quotation is from Section 2, page 4, weighted inequality claim of the cited edition."
+    },
+    "dependencies": "The frozen statement uses the finite set, number theoretic and ordered field definitions from Mathlib.",
+    "domains": "The first sum ranges from zero through the index before the last. The last term has the same dyadic weight as the previous term.",
+    "nonvacuity": "The sequence of all zeros satisfies every premise for every permitted length.",
+    "preparer": "site-publication-69f1309faf8d06e67e05be5ab349a43d0175cdec",
+    "reviewer": "site-review-4P6DS2BhaRzVq-KA6xXWrykrDK0cfXmj24cHWNMbhsc",
+    "source_sha256": "576ec35410be4e68820aeb2b5b151a12c6a42ed01c068c4a5ad967e99038d933",
+    "target_digest": "9c56f49243d599ca5ce067fe9313314ccf9fcffd6576c2fe57082e7d2f3dddeb"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Žarko Ranđelović"
+    ],
+    "locator": "Section 2, page 4, weighted inequality claim",
+    "path": "README.md",
+    "prior_credit": "Žarko Ranđelović states and proves this result in the cited edition at Section 2, page 4, weighted inequality claim.",
+    "revision": "69f1309faf8d06e67e05be5ab349a43d0175cdec",
+    "sha256": "576ec35410be4e68820aeb2b5b151a12c6a42ed01c068c4a5ad967e99038d933"
+  },
+  "source_digest": "576ec35410be4e68820aeb2b5b151a12c6a42ed01c068c4a5ad967e99038d933",
+  "sources": {
+    "README.md": {
+      "sha256": "576ec35410be4e68820aeb2b5b151a12c6a42ed01c068c4a5ad967e99038d933"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  ∀ (l : ℕ) (b : ℕ → ℝ), 2 ≤ l →\n    b l ≤ 1/2 → b 0 ≤ 3/4 → 2 * b 0 + b 1 ≤ 2 →\n    (∀ k : ℕ, 1 ≤ k → k < l → b k + b (k + 1) ≤ 1) →\n    (∑ k ∈ Finset.range l, b k / (2 : ℝ) ^ k) + b l / (2 : ℝ) ^ (l - 1) ≤ 5/4\n",
+    "state": "preparing",
+    "target_digest": "9c56f49243d599ca5ce067fe9313314ccf9fcffd6576c2fe57082e7d2f3dddeb"
+  },
+  "target_id": "proposition"
+}
