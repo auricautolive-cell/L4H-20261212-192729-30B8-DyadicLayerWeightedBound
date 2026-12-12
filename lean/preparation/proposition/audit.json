@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At length two the sole adjacent inequality pairs the entries at one and two, and the two last weights both equal one half.",
+      "clause": "source-claim",
+      "conclusion": "The nonnegative combination of these inequalities in the proof produces the coefficient of every entry and the exact upper bound five fourths.",
+      "definitions": "The weighted sum uses the inverse powers of two on the initial entries and the doubled terminal weight displayed in the claim.",
+      "dependencies": "The formal target uses finite real sums, natural-index powers of two and ordinary ordered real arithmetic.",
+      "hypotheses": "The four assumptions are the terminal bound, the first-entry bound, the first-two-entry inequality and the adjacent inequalities beginning at index one.",
+      "nonvacuity": "The choice with first entry three quarters and every other entry one half attains equality and meets every displayed assumption.",
+      "quantifiers": "The integer length is at least two and the real sequence is universally quantified. Only entries from zero through that length are used.",
+      "scope_and_credit": "This is the standalone weighted claim used in the second case of Proposition 2 on page four.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ad4fa529444ebf3fbd150a4c2ded9e73bec01a2e11a82e06f796e1b125dd3574",
+  "repository": "lean4human/L4H-20261212-192729-30B8-DyadicLayerWeightedBound",
+  "reviewer_operation": "site-review-4P6DS2BhaRzVq-KA6xXWrykrDK0cfXmj24cHWNMbhsc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The integer length is at least two and the real sequence is universally quantified. Only entries from zero through that length are used. The weighted sum uses the inverse powers of two on the initial entries and the doubled terminal weight displayed in the claim. The four assumptions are the terminal bound, the first-entry bound, the first-two-entry inequality and the adjacent inequalities beginning at index one. The nonnegative combination of these inequalities in the proof produces the coefficient of every entry and the exact upper bound five fourths. At length two the sole adjacent inequality pairs the entries at one and two, and the two last weights both equal one half. The choice with first entry three quarters and every other entry one half attains equality and meets every displayed assumption. The formal target uses finite real sums, natural-index powers of two and ordinary ordered real arithmetic. This is the standalone weighted claim used in the second case of Proposition 2 on page four.",
+  "source_digest": "576ec35410be4e68820aeb2b5b151a12c6a42ed01c068c4a5ad967e99038d933",
+  "target_id": "proposition"
+}
