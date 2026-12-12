@@ -24,6 +24,30 @@
           "value": "本题对应原文陈述《相邻层密度的加权不等式》，给出可独立核验的 Lean 命题。"
         }
       },
+      "review": {
+        "boundary_cases": "At minimum length two the sum has its three stated terms and one adjacent-pair assumption.",
+        "correspondence": {
+          "conclusion": "The closed proposition states the full claimed bound or statement for all the source parameters.",
+          "correspondence": "The first sum ranges from zero through the index before the last. The last term has the same dyadic weight as the previous term.",
+          "definitions": "The input sequence has real entries and only the stated upper bounds.",
+          "hypotheses": "The quantified restrictions on the input agree with the arithmetic setting in the fixed edition.",
+          "reviewer": "site-review-4P6DS2BhaRzVq-KA6xXWrykrDK0cfXmj24cHWNMbhsc",
+          "scope": "The finite weighted inequality converts the adjacent-layer bounds into the required density estimate.",
+          "source_statement": "The point quotation is from Section 2, page 4, weighted inequality claim of the cited edition."
+        },
+        "dependencies": "The frozen statement uses the finite set, number theoretic and ordered field definitions from Mathlib.",
+        "domains": "The first sum ranges from zero through the index before the last. The last term has the same dyadic weight as the previous term.",
+        "evidence": {
+          "audit_sha256": "475487ca7f59be16dd644fd4664e8360f9ed64a136995e52494f7c8a82195bad",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ad4fa529444ebf3fbd150a4c2ded9e73bec01a2e11a82e06f796e1b125dd3574"
+        },
+        "nonvacuity": "The sequence of all zeros satisfies every premise for every permitted length.",
+        "preparer": "site-publication-69f1309faf8d06e67e05be5ab349a43d0175cdec",
+        "reviewer": "site-review-4P6DS2BhaRzVq-KA6xXWrykrDK0cfXmj24cHWNMbhsc",
+        "source_sha256": "576ec35410be4e68820aeb2b5b151a12c6a42ed01c068c4a5ad967e99038d933",
+        "target_digest": "9c56f49243d599ca5ce067fe9313314ccf9fcffd6576c2fe57082e7d2f3dddeb"
+      },
       "source": {
         "authors": [
           "Žarko Ranđelović"
@@ -34,7 +58,7 @@
         "revision": "69f1309faf8d06e67e05be5ab349a43d0175cdec",
         "sha256": "576ec35410be4e68820aeb2b5b151a12c6a42ed01c068c4a5ad967e99038d933"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "9c56f49243d599ca5ce067fe9313314ccf9fcffd6576c2fe57082e7d2f3dddeb"
     }
   }
